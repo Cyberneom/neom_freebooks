@@ -1,0 +1,21 @@
+library;
+
+export 'data/implementations/freebooks_hive_store.dart';
+export 'data/sources/aggregated_public_domain_source.dart';
+export 'data/sources/internet_archive_pdf_source.dart';
+export 'data/sources/open_library_pdf_source.dart';
+export 'data/sources/public_domain_url_guard.dart';
+export 'data/sources/wikimedia_commons_pdf_source.dart';
+export 'data/translations/freebooks_de_translations.dart';
+export 'data/translations/freebooks_en_translations.dart';
+export 'data/translations/freebooks_es_translations.dart';
+export 'data/translations/freebooks_fr_translations.dart';
+export 'domain/models/public_domain_book.dart';
+export 'domain/use_cases/public_domain_pdf_source.dart';
+export 'freebooks_routes.dart';
+export 'ui/freebook_detail_page.dart';
+export 'ui/freebooks_catalog_controller.dart';
+export 'ui/freebooks_home_page.dart';
+export 'ui/widgets/freebook_card.dart';
+export 'utils/constants/freebooks_constants.dart';
+export 'utils/constants/freebooks_translation_constants.dart';

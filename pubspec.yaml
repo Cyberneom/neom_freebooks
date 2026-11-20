@@ -1,16 +1,19 @@
 name: neom_freebooks
-description: FreeBooks to read in EPUB
-version: 1.2.0
+description: Public-domain PDF book catalog for Open Neom & EMXI backed by open internet APIs (Open Library, Internet Archive Text PDF, Wikimedia Commons), ready for EMXI PDF reader and neom_tts narration.
+version: 2.0.0
 homepage: https://github.com/Cyberneom/neom_freebooks
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+publish_to: 'none'
 
 environment:
-  sdk: ">=3.8.0 <4.0.0"
-  flutter: ">=1.19.0"
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.41.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  hive_ce_flutter: ^2.5.0
+  http: ^1.6.0
+  sint: ^2.0.2
 
   neom_core:
     git:
@@ -19,17 +22,9 @@ dependencies:
     git:
       url: git@github.com:Open-Neom/neom_commons.git
 
-  provider: ^6.1.2
-  xml2json: ^6.2.4
-  objectdb: ^1.2.1+1 #VERIFY IF NEEDED
-  flutter_spinkit: ^5.2.1
-  fluttertoast: ^8.2.8
-  dio: ^5.8.0+1
-  epub_view: ^3.2.0
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 flutter:

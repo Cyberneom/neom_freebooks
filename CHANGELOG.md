@@ -1,23 +1,7 @@
-### 1.2.0 - SDK Update & Maintenance Release
-- Updated SDK constraints to `>=3.8.0 <4.0.0`
-- Updated Flutter environment to `>=1.19.0`
-- Updated `flutter_lints` to `^5.0.0`
-- Updated `dio` to `^5.8.0+1`
-- Code maintenance and dependency alignment with ecosystem
+# Changelog
 
----
-
-### 1.0.0 - Initial Release
-FreeBooks module for reading EPUB format books in the Open Neom ecosystem.
-
-Key Features:
-- EPUB book reader with `epub_view` integration
-- XML to JSON parsing for book data
-- Local book storage with ObjectDB
-- Spinner loading states with FlutterSpinKit
-- Toast notifications with Fluttertoast
-- Network requests with Dio
-
-Leverages Core Modules:
-- Built upon `neom_core` for foundational services
-- Uses `neom_commons` for shared UI components
+## 2.0.0
+- Replaced legacy EPUB / Provider / ObjectDB / Dio / xml2json stack with SINT + `http` + `hive_ce_flutter`.
+- Added pluggable multi-API public-domain PDF catalog (`OpenLibraryPdfSource`, `InternetArchivePdfSource`, `WikimediaCommonsPdfSource`, and `AggregatedPublicDomainSource`).
+- Added `PublicDomainBook.toAppReleaseItem()` handoff to EMXI's PDF reader (`AppRouteConstants.reading` with `isFree: true`) for full reading and `neom_tts` narration without self-hosted storage or dependency on `neom_books`.
+- Preserved and hardened anti-SSRF URL validation in `PublicDomainUrlGuard`.
