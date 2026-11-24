@@ -63,7 +63,8 @@ void main() {
     expect(find.text('Dominio Público'), findsWidgets);
     expect(find.text('Azul'), findsWidgets);
     expect(find.text('Rubén Darío'), findsOneWidget);
-    expect(find.text('PDF · TTS'), findsOneWidget);
+    expect(find.text('PDF'), findsOneWidget);
+    expect(find.textContaining('TTS'), findsNothing);
     expect(tester.takeException(), isNull);
 
     // Book card + "Leer" button should be visible above the fold on mobile!
@@ -112,7 +113,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('FreebookDetailPage renders cleanly on wide viewport and launches PDF+TTS and Flipbook', (tester) async {
+  testWidgets('FreebookDetailPage renders cleanly on wide viewport and launches unified PDF reader', (tester) async {
     tester.view.physicalSize = const Size(1280, 900);
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.resetPhysicalSize);
@@ -141,23 +142,19 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('Leer PDF y Escuchar (TTS)'), findsOneWidget);
-    expect(find.text('Abrir en Flipbook'), findsOneWidget);
+    expect(find.text('Leer libro'), findsOneWidget);
+    expect(find.textContaining('TTS'), findsNothing);
+    expect(find.text('Abrir en Flipbook'), findsNothing);
     expect(find.text('Dominio Público · Gratis'), findsOneWidget);
     expect(tester.takeException(), isNull);
 
-    await tester.tap(find.text('Leer PDF y Escuchar (TTS)'));
+    await tester.tap(find.text('Leer libro'));
     await tester.pumpAndSettle();
     expect(navigated, hasLength(1));
     expect(
       navigated.first.$1,
       AppRouteConstants.readingPath(sampleBook.id, slug: sampleBook.slug),
     );
-
-    await tester.tap(find.text('Abrir en Flipbook'));
-    await tester.pumpAndSettle();
-    expect(navigated, hasLength(2));
-    expect(navigated.last.$1, '/flipbook/reader');
   });
 }
 

@@ -188,7 +188,7 @@ class _FreebookDetailPageState extends State<FreebookDetailPage> {
               AppColor.bondiBlue,
             ),
             _buildBadge(
-              Icons.record_voice_over_rounded,
+              Icons.menu_book_rounded,
               FreebooksTranslationConstants.pdfTtsReady.tr,
               Colors.tealAccent,
             ),
@@ -246,24 +246,6 @@ class _FreebookDetailPageState extends State<FreebookDetailPage> {
                     : FreebooksTranslationConstants.readAndListen.tr,
                 style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-            ),
-            OutlinedButton.icon(
-              style: OutlinedButton.styleFrom(
-                foregroundColor: Colors.white,
-                side: BorderSide(color: AppColor.bondiBlue),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 18,
-                  vertical: 14,
-                ),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(12),
-                ),
-              ),
-              onPressed: isOpening
-                  ? null
-                  : () => controller.openBookInFlipbook(book),
-              icon: const Icon(Icons.auto_stories_outlined),
-              label: Text(FreebooksTranslationConstants.openFlipbook.tr),
             ),
           ],
         ),

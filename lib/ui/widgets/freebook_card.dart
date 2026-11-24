@@ -69,13 +69,13 @@ class FreebookCard extends StatelessWidget {
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Icon(
-                              Icons.record_voice_over_rounded,
+                              Icons.picture_as_pdf_outlined,
                               size: 11,
                               color: AppColor.bondiBlue,
                             ),
                             const SizedBox(width: 4),
                             const Text(
-                              'PDF · TTS',
+                              'PDF',
                               style: TextStyle(
                                 fontSize: 9,
                                 fontWeight: FontWeight.bold,

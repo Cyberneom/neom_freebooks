@@ -4,21 +4,21 @@ class FreebooksEnTranslations {
   static const Map<String, String> values = {
     FreebooksTranslationConstants.catalogTitle: 'Public Domain',
     FreebooksTranslationConstants.catalogSubtitle:
-        'Open-access PDF books ready to read and listen with TTS narration',
+        'Open-access PDF books ready to read and listen',
     FreebooksTranslationConstants.searchHint:
         'Search title, author or topic (e.g. Austen, Poe, Philosophy)...',
     FreebooksTranslationConstants.allCategories: 'All',
     FreebooksTranslationConstants.allSources: 'All sources',
     FreebooksTranslationConstants.favorites: 'Favorites',
     FreebooksTranslationConstants.recentlyRead: 'Recently opened',
-    FreebooksTranslationConstants.readAndListen: 'Read PDF & Listen (TTS)',
+    FreebooksTranslationConstants.readAndListen: 'Read book',
     FreebooksTranslationConstants.openFlipbook: 'Open in Flipbook',
     FreebooksTranslationConstants.resolvingPdf:
         'Verifying selectable-text PDF...',
     FreebooksTranslationConstants.pdfUnavailable:
         'No valid public-domain PDF was found for this edition.',
     FreebooksTranslationConstants.publicDomainBadge: 'Public Domain · Free',
-    FreebooksTranslationConstants.pdfTtsReady: 'PDF + TTS Audio',
+    FreebooksTranslationConstants.pdfTtsReady: 'Digital edition · PDF',
     FreebooksTranslationConstants.unknownAuthor: 'Unknown author',
     FreebooksTranslationConstants.noResults:
         'No public-domain PDF books matched your search.',

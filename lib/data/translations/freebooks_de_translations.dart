@@ -4,21 +4,21 @@ class FreebooksDeTranslations {
   static const Map<String, String> values = {
     FreebooksTranslationConstants.catalogTitle: 'Gemeinfrei',
     FreebooksTranslationConstants.catalogSubtitle:
-        'Offene PDF-Bücher bereit zum Lesen und Anhören mit TTS-Vorlesefunktion',
+        'Offene PDF-Bücher bereit zum Lesen und Anhören',
     FreebooksTranslationConstants.searchHint:
         'Titel, Autor oder Thema suchen...',
     FreebooksTranslationConstants.allCategories: 'Alle',
     FreebooksTranslationConstants.allSources: 'Alle Quellen',
     FreebooksTranslationConstants.favorites: 'Favoriten',
     FreebooksTranslationConstants.recentlyRead: 'Zuletzt geöffnet',
-    FreebooksTranslationConstants.readAndListen: 'PDF lesen & anhören (TTS)',
+    FreebooksTranslationConstants.readAndListen: 'Buch lesen',
     FreebooksTranslationConstants.openFlipbook: 'Im Flipbook öffnen',
     FreebooksTranslationConstants.resolvingPdf:
         'PDF mit auswählbarem Text wird geprüft...',
     FreebooksTranslationConstants.pdfUnavailable:
         'Für diese Ausgabe wurde kein gültiges gemeinfreies PDF gefunden.',
     FreebooksTranslationConstants.publicDomainBadge: 'Gemeinfrei · Kostenlos',
-    FreebooksTranslationConstants.pdfTtsReady: 'PDF + TTS-Audio',
+    FreebooksTranslationConstants.pdfTtsReady: 'Digitale Ausgabe · PDF',
     FreebooksTranslationConstants.unknownAuthor: 'Unbekannter Autor',
     FreebooksTranslationConstants.noResults:
         'Keine gemeinfreien PDF-Bücher für diese Suche gefunden.',

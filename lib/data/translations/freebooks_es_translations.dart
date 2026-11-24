@@ -4,21 +4,21 @@ class FreebooksEsTranslations {
   static const Map<String, String> values = {
     FreebooksTranslationConstants.catalogTitle: 'Dominio Público',
     FreebooksTranslationConstants.catalogSubtitle:
-        'Libros abiertos en PDF listos para leer y escuchar con narración TTS',
+        'Libros abiertos en PDF listos para leer y escuchar',
     FreebooksTranslationConstants.searchHint:
         'Buscar título, autor o tema (ej. Cervantes, Poe, Filosofía)...',
     FreebooksTranslationConstants.allCategories: 'Todos',
     FreebooksTranslationConstants.allSources: 'Todas las fuentes',
     FreebooksTranslationConstants.favorites: 'Favoritos',
     FreebooksTranslationConstants.recentlyRead: 'Recién abiertos',
-    FreebooksTranslationConstants.readAndListen: 'Leer PDF y Escuchar (TTS)',
+    FreebooksTranslationConstants.readAndListen: 'Leer libro',
     FreebooksTranslationConstants.openFlipbook: 'Abrir en Flipbook',
     FreebooksTranslationConstants.resolvingPdf:
         'Verificando PDF con texto seleccionable...',
     FreebooksTranslationConstants.pdfUnavailable:
         'No se encontró un PDF público válido para esta edición.',
     FreebooksTranslationConstants.publicDomainBadge: 'Dominio Público · Gratis',
-    FreebooksTranslationConstants.pdfTtsReady: 'PDF + Audio TTS',
+    FreebooksTranslationConstants.pdfTtsReady: 'Edición digital · PDF',
     FreebooksTranslationConstants.unknownAuthor: 'Autor desconocido',
     FreebooksTranslationConstants.noResults:
         'No encontramos libros en PDF para esta búsqueda.',
